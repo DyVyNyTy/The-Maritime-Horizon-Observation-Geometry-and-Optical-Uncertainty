@@ -51,7 +51,11 @@ I'm not claiming that we discovered a new physical law. Much of the physics is e
 
 The original archive contains source code, simulated results, field-literature comparisons, adverse results and verification logs. Ten selected scripts were rerun during compilation and their outputs matched the archived CSVs byte for byte. The other scripts were preserved without a fresh rerun. Some original scripts use absolute `/mnt/data` paths; inspect those paths and run in a disposable copy.
 
-The [source notes](SOURCES.md) explain how the published literature connects to the work. Files are being transferred from the original research archive; see [transfer status](ARCHIVE_STATUS.md) for what is actually available here.
+The [source notes](SOURCES.md) explain how the published literature connects to the work. All 33 original Python scripts, 31 CSV datasets and the original text result are available here, with matching archived blob hashes.
+
+- [Read the full research report (text edition)](REPORT.md)
+- [Find an experiment and its data](research/README.md)
+- [Check original file hashes and archive status](ARCHIVE_STATUS.md)
 
 I'm interested in constructive criticism, independent replication and further investigation, not defending a predetermined conclusion.
 
