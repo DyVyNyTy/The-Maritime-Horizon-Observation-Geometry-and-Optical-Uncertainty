@@ -6,7 +6,7 @@ I'm not disputing Earth's curvature or advocating for flat Earth. I'm asking whe
 
 If you watch a ship move away across water and its hull disappears before the upper decks, is that alone enough to tell you exactly why it disappeared? What changes when you zoom in, raise the camera or observe on a different day?
 
-That question led to 37 stages of investigation, with 33 Python scripts and 31 numerical datasets preserved in the original research archive. I used AI assistance for the mathematics, code, literature review and compilation. This is exploratory work, not a peer-reviewed publication.
+That question led to 37 stages of investigation, with 33 Python scripts and 31 numerical datasets preserved in the original research archive. 
 
 ## A few things we found
 
